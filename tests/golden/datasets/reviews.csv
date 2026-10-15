@@ -1,0 +1,16 @@
+review_id,restaurant_id,rating,review_text,review_date
+50001,1001,5,Excellent butter chicken and attentive service.,2026-07-02
+50002,1001,4,"Good food, slightly crowded at dinner.",2026-07-18
+50003,1002,5,Biryani was flavorful and arrived hot.,2026-07-05
+50004,1003,5,Fresh seafood and excellent service.,2026-07-09
+50005,1004,3,Food was good but delivery was late.,2026-07-11
+50006,1005,4,Crispy dosa and quick service.,2026-07-14
+50007,1006,5,Great traditional thali experience.,2026-07-21
+50008,1007,3,Decent noodles but portions were small.,2026-07-22
+50009,1008,5,Authentic Kerala flavors.,2026-07-25
+50010,1009,4,Nice vegetarian options and clean ambience.,2026-07-26
+50011,1010,4,Good kebabs and family seating.,2026-07-28
+50012,1011,3,"Tasty food, service could be faster.",2026-07-29
+50013,1012,5,Excellent seafood and location.,2026-08-01
+50014,1013,4,Great street food for the price.,2026-08-03
+50015,1014,5,Premium dining with excellent service.,2026-08-05

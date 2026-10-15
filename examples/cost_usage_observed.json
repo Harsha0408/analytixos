@@ -1,0 +1,29 @@
+{
+  "session_id": null,
+  "currency": "USD",
+  "warehouse_attribution_status": "no_rows_returned",
+  "cortex_usage_status": "partial",
+  "query_coverage_exhaustive": false,
+  "query_attribution_records": [],
+  "cortex_usage_records": [
+    {
+      "QUERY_ID": "01c7b075-0204-edd3-0005-7aa20007a1ce",
+      "FUNCTION_NAME": "AI_CLASSIFY",
+      "MODEL_NAME": null,
+      "CREDITS": 0.006855840
+    },
+    {
+      "QUERY_ID": "01c7b075-0204-ee6a-0005-7aa20007c2c2",
+      "FUNCTION_NAME": "SENTIMENT",
+      "MODEL_NAME": null,
+      "CREDITS": 0.000020610
+    }
+  ],
+  "reconciled_at": null,
+  "notes": [
+    "Cortex rows were transcribed from the query result supplied in the conversation.",
+    "Warehouse attribution query returned no rows at the time of checking; this is pending/unavailable, not zero.",
+    "Only six distinct query IDs are present in the supplied events.jsonl. This does not prove all SQL/Cortex operations for the complete run were logged.",
+    "No contract-specific USD-per-credit rate was supplied, so currency cost is not calculated."
+  ]
+}

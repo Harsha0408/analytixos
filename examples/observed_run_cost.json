@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "run_id": "33011a995b0e4ce2b5c248c48cdbb2bf",
+  "session_id": null,
+  "project": "pilot_7e92693129c3",
+  "release_version": "v44",
+  "run_status": "completed",
+  "started_at": "2026-10-12T22:12:18.554334+00:00",
+  "finished_at": "2026-10-12T22:21:14.313907+00:00",
+  "run_duration_seconds": 535.76,
+  "generated_at": "2026-10-12T22:49:10.666547+00:00",
+  "currency": "USD",
+  "cost_status": "partial",
+  "costs": {
+    "warehouse_compute_credits": null,
+    "warehouse_compute_credits_observed_subtotal": null,
+    "query_acceleration_credits": null,
+    "query_acceleration_credits_observed_subtotal": null,
+    "cortex_ai_credits_measured": 0.00687645,
+    "known_credits_sum_partial": 0.00687645,
+    "configured_usd_per_credit": null,
+    "known_cost_usd_partial": null,
+    "total_cost_usd": null,
+    "storage_cost_usd": null,
+    "application_cost_usd": null,
+    "allocated_overhead_usd": null
+  },
+  "coverage": {
+    "distinct_query_ids_discovered_in_run_artifacts": 6,
+    "query_ids_in_report_including_window_candidates": 6,
+    "query_ids_with_warehouse_attribution": 0,
+    "query_ids_with_cortex_usage": 2,
+    "query_coverage_exhaustive": false,
+    "warehouse_attribution_status": "pending",
+    "cortex_usage_status": "measured_partial",
+    "query_tags_present_in_run_artifacts": false,
+    "limitations": [
+      "Only query IDs recorded in the provided run artifacts are discovered; this does not prove all run queries were captured.",
+      "Warehouse attribution with no returned rows is pending/unavailable, not zero cost.",
+      "A complete currency total requires actual account-specific rates and all required billable components."
+    ]
+  },
+  "operations": {
+    "text_ai": {
+      "query_ids": [
+        "01c7b075-0204-edd3-0005-7aa20007a1ce",
+        "01c7b075-0204-ee6a-0005-7aa20007c2c2"
+      ],
+      "warehouse_compute_credits": null,
+      "warehouse_compute_credits_observed_subtotal": null,
+      "query_acceleration_credits": null,
+      "query_acceleration_credits_observed_subtotal": null,
+      "cortex_ai_credits_measured": 0.00687645,
+      "cortex_query_count": 2,
+      "warehouse_query_count": 0,
+      "warehouse_attribution_missing_count": 2,
+      "query_id_count": 2
+    },
+    "kpi_generation": {
+      "query_ids": [
+        "01c7b07c-0204-eaa0-0005-7aa200079382",
+        "01c7b07c-0204-edd3-0005-7aa20007a1da",
+        "01c7b07c-0204-ee6a-0005-7aa20007c2d6",
+        "01c7b07c-0204-ee91-0005-7aa20007d1ea"
+      ],
+      "warehouse_compute_credits": null,
+      "warehouse_compute_credits_observed_subtotal": null,
+      "query_acceleration_credits": null,
+      "query_acceleration_credits_observed_subtotal": null,
+      "cortex_ai_credits_measured": null,
+      "cortex_query_count": 0,
+      "warehouse_query_count": 0,
+      "warehouse_attribution_missing_count": 4,
+      "query_id_count": 4
+    }
+  },
+  "queries": [
+    {
+      "query_id": "01c7b075-0204-edd3-0005-7aa20007a1ce",
+      "stage": "text_intelligence",
+      "event": "stage_complete",
+      "first_seen_at": "2026-10-12T22:13:18.765838+00:00",
+      "source_paths": [
+        {
+          "file": "events.jsonl",
+          "sequence": 30,
+          "path": "details.field_statuses[0].materialization_query_id"
+        }
+      ],
+      "query_kind": "text_ai_materialization_or_function_call",
+      "warehouse_compute_credits": null,
+      "query_acceleration_credits": null,
+      "cortex_ai_credits": 0.00685584,
+      "attribution_status": "cortex_measured_warehouse_pending",
+      "cortex_ai_credits_observed_subtotal": 0.00685584,
+      "cortex_functions": [
+        "AI_CLASSIFY"
+      ],
+      "cortex_models": [],
+      "cortex_usage_rows": 1
+    },
+    {
+      "query_id": "01c7b075-0204-ee6a-0005-7aa20007c2c2",
+      "stage": "text_intelligence",
+      "event": "stage_complete",
+      "first_seen_at": "2026-10-12T22:13:18.765838+00:00",
+      "source_paths": [
+        {
+          "file": "events.jsonl",
+          "sequence": 30,
+          "path": "details.field_statuses[0].query_id"
+        }
+      ],
+      "query_kind": "text_intelligence",
+      "warehouse_compute_credits": null,
+      "query_acceleration_credits": null,
+      "cortex_ai_credits": 2.061e-05,
+      "attribution_status": "cortex_measured_warehouse_pending",
+      "cortex_ai_credits_observed_subtotal": 2.061e-05,
+      "cortex_functions": [
+        "SENTIMENT"
+      ],
+      "cortex_models": [],
+      "cortex_usage_rows": 1
+    },
+    {
+      "query_id": "01c7b07c-0204-eaa0-0005-7aa200079382",
+      "stage": "kpi_execution",
+      "event": "stage_complete",
+      "first_seen_at": "2026-10-12T22:20:40.601392+00:00",
+      "source_paths": [
+        {
+          "file": "events.jsonl",
+          "sequence": 45,
+          "path": "details.kpi_lineage[2].query_id"
+        }
+      ],
+      "query_kind": "kpi_execution",
+      "warehouse_compute_credits": null,
+      "query_acceleration_credits": null,
+      "cortex_ai_credits": null,
+      "attribution_status": "pending"
+    },
+    {
+      "query_id": "01c7b07c-0204-edd3-0005-7aa20007a1da",
+      "stage": "kpi_execution",
+      "event": "stage_complete",
+      "first_seen_at": "2026-10-12T22:20:40.601392+00:00",
+      "source_paths": [
+        {
+          "file": "events.jsonl",
+          "sequence": 45,
+          "path": "details.kpi_lineage[0].query_id"
+        }
+      ],
+      "query_kind": "kpi_execution",
+      "warehouse_compute_credits": null,
+      "query_acceleration_credits": null,
+      "cortex_ai_credits": null,
+      "attribution_status": "pending"
+    },
+    {
+      "query_id": "01c7b07c-0204-ee6a-0005-7aa20007c2d6",
+      "stage": "kpi_execution",
+      "event": "stage_complete",
+      "first_seen_at": "2026-10-12T22:20:40.601392+00:00",
+      "source_paths": [
+        {
+          "file": "events.jsonl",
+          "sequence": 45,
+          "path": "details.kpi_lineage[3].query_id"
+        }
+      ],
+      "query_kind": "kpi_execution",
+      "warehouse_compute_credits": null,
+      "query_acceleration_credits": null,
+      "cortex_ai_credits": null,
+      "attribution_status": "pending"
+    },
+    {
+      "query_id": "01c7b07c-0204-ee91-0005-7aa20007d1ea",
+      "stage": "kpi_execution",
+      "event": "stage_complete",
+      "first_seen_at": "2026-10-12T22:20:40.601392+00:00",
+      "source_paths": [
+        {
+          "file": "events.jsonl",
+          "sequence": 45,
+          "path": "details.kpi_lineage[1].query_id"
+        }
+      ],
+      "query_kind": "kpi_execution",
+      "warehouse_compute_credits": null,
+      "query_acceleration_credits": null,
+      "cortex_ai_credits": null,
+      "attribution_status": "pending"
+    }
+  ],
+  "run_artifact_diagnostics": {
+    "events_jsonl_lines": 84,
+    "run_json_event_count": 76,
+    "distinct_event_sequence_values": 57,
+    "event_line_count_matches_run_summary": false,
+    "stages_observed": [
+      "bootstrap",
+      "business",
+      "cortex",
+      "curated_data_quality",
+      "data_quality",
+      "evaluation",
+      "governance",
+      "ingestion",
+      "insights",
+      "kpi",
+      "kpi_approval",
+      "kpi_execution",
+      "mart",
+      "mart_execution",
+      "modeling",
+      "normalization",
+      "product",
+      "repair",
+      "schema",
+      "semantic",
+      "text_intelligence",
+      "validation",
+      "visualization",
+      "workflow"
+    ],
+    "observed_attribution_status_input": "no_rows_returned",
+    "observed_cortex_status_input": "partial",
+    "query_history_candidate_rows": 0
+  },
+  "reconciliation": {
+    "source_usage_file": "/mnt/data/analytixos_run_cost_bundle/examples/observed_usage.json",
+    "reconciled_at": null,
+    "warehouse_query_attribution_records": 0,
+    "cortex_usage_records": 2,
+    "notes": [
+      "Cortex rows were transcribed from the query result supplied in the conversation.",
+      "Warehouse attribution query returned no rows at the time of checking; this is pending/unavailable, not zero.",
+      "Only six distinct query IDs are present in the supplied events.jsonl. This does not prove all SQL/Cortex operations for the complete run were logged.",
+      "No contract-specific USD-per-credit rate was supplied, so currency cost is not calculated."
+    ]
+  }
+}

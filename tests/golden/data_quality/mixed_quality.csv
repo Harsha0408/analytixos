@@ -1,0 +1,5 @@
+record_key,amount,event_date,category
+A-1,10,2026-01-01,alpha
+A-2,,2026-01-02,beta
+A-2,999999,not-a-date,beta
+A-4,-5,2026-01-04,

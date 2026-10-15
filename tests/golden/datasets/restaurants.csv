@@ -1,0 +1,16 @@
+restaurant_id,name,city,locality,cuisines,aggregate_rating,rating_text,average_cost_for_two,price_range,currency,votes,has_table_booking,has_online_delivery,is_delivering
+1001,Masala Junction,Delhi,Connaught Place,Indian,4.4,Very Good,850,3,INR,12,True,True,True
+1002,Biryani House,Hyderabad,Banjara Hills,"Biryani, Indian",4.2,Very Good,700,3,INR,8,True,True,True
+1003,Coastal Curry,Bengaluru,Indiranagar,"South Indian, Seafood",4.6,Excellent,1100,4,INR,15,True,True,True
+1004,Punjabi Tadka,Mumbai,Andheri West,"North Indian, Punjabi",4.0,Very Good,650,2,INR,10,True,True,True
+1005,Dosa District,Chennai,T Nagar,South Indian,4.3,Very Good,450,2,INR,7,True,True,True
+1006,Royal Thali,Jaipur,C Scheme,"Rajasthani, Indian",4.5,Excellent,900,3,INR,14,True,False,False
+1007,Wok Street,Pune,Koregaon Park,"Chinese, Asian",3.9,Good,800,3,INR,11,False,True,True
+1008,Kerala Kitchen,Kochi,Edappally,"Kerala, South Indian",4.7,Excellent,600,2,INR,6,True,True,True
+1009,The Green Plate,Ahmedabad,Navrangpura,"Gujarati, Vegetarian",4.1,Very Good,550,2,INR,9,True,True,True
+1010,Deccan Grill,Hyderabad,Jubilee Hills,"Indian, Mughlai",4.3,Very Good,1250,4,INR,18,True,True,True
+1011,Bengal Bites,Kolkata,Salt Lake,"Bengali, Indian",4.0,Very Good,700,3,INR,13,True,True,True
+1012,Goan Coast,Goa,Panaji,"Goan, Seafood",4.6,Excellent,1400,4,INR,20,True,False,False
+1013,Street Chaat Co,Lucknow,Hazratganj,"Street Food, North Indian",4.2,Very Good,350,1,INR,5,False,True,True
+1014,Saffron Table,Gurugram,Sector 29,"Indian, Continental",4.4,Very Good,1600,4,INR,16,True,True,True
+1015,Mysore Meals,Mysuru,Vijayanagar,South Indian,4.5,Excellent,400,1,INR,7,False,True,True

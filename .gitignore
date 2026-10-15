@@ -1,0 +1,32 @@
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+.envps*
+.streamlit/secrets.toml
+secrets/
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Runtime data and local databases
+/outputs/
+/backups/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+.DS_Store
+
+# Frontend dependencies
+node_modules/

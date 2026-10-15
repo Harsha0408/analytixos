@@ -1,0 +1,204 @@
+{
+  "description": "Fixed regression oracle for the uploaded synthetic test CSVs. Monetary sums are kept in source units/currency and no currency is inferred for transactions/disputes.",
+  "sources": {
+    "transactions.csv": {
+      "rows": 26,
+      "columns": 7,
+      "cells": 182,
+      "null_cells": 0,
+      "exact_duplicate_rows": 0,
+      "column_names": [
+        "txn_id",
+        "customer_id",
+        "amount",
+        "status",
+        "timestamp",
+        "channel",
+        "merchant"
+      ],
+      "amount_sum": 69486.0,
+      "unique_txn_ids": 26
+    },
+    "disputes.csv": {
+      "rows": 20,
+      "columns": 8,
+      "cells": 160,
+      "null_cells": 0,
+      "exact_duplicate_rows": 0,
+      "column_names": [
+        "dispute_id",
+        "customer_id",
+        "txn_id",
+        "description",
+        "txn_type",
+        "channel",
+        "amount",
+        "created_at"
+      ],
+      "amount_sum": 61569.0,
+      "unique_dispute_ids": 20
+    },
+    "restaurants.csv": {
+      "rows": 15,
+      "columns": 14,
+      "cells": 210,
+      "null_cells": 0,
+      "exact_duplicate_rows": 0,
+      "column_names": [
+        "restaurant_id",
+        "name",
+        "city",
+        "locality",
+        "cuisines",
+        "aggregate_rating",
+        "rating_text",
+        "average_cost_for_two",
+        "price_range",
+        "currency",
+        "votes",
+        "has_table_booking",
+        "has_online_delivery",
+        "is_delivering"
+      ],
+      "mean_aggregate_rating": 4.3133,
+      "mean_average_cost_for_two": 820.0,
+      "table_booking_rate": 0.8,
+      "online_delivery_rate": 0.8667
+    },
+    "reviews.csv": {
+      "rows": 15,
+      "columns": 5,
+      "cells": 75,
+      "null_cells": 0,
+      "exact_duplicate_rows": 0,
+      "column_names": [
+        "review_id",
+        "restaurant_id",
+        "rating",
+        "review_text",
+        "review_date"
+      ],
+      "mean_rating": 4.2667
+    },
+    "reservations.csv": {
+      "rows": 8,
+      "columns": 6,
+      "cells": 48,
+      "null_cells": 0,
+      "exact_duplicate_rows": 0,
+      "column_names": [
+        "reservation_id",
+        "restaurant_id",
+        "reservation_date",
+        "reservation_time",
+        "party_size",
+        "status"
+      ],
+      "party_size_sum": 34,
+      "reservation_count": 8
+    }
+  },
+  "relationships": {
+    "relationship_key": "txn_id",
+    "transactions": 26,
+    "disputes": 20,
+    "matched_transaction_rows": 20,
+    "unmatched_transaction_rows": 6,
+    "raw_dispute_link_rate": 0.769231
+  },
+  "join_fanout_regression": {
+    "correct_reservation_count": 8,
+    "correct_party_size_sum": 34,
+    "naive_join_reservation_rows": 9,
+    "naive_join_party_size_sum": 38,
+    "expected_safe_strategy": "Aggregate reviews and reservations at restaurant grain independently before combining measures."
+  },
+  "near_duplicate_candidates": {
+    "transactions.csv": [
+      {
+        "left_row_index": 0,
+        "right_row_index": 1,
+        "time_delta_seconds": 15.0,
+        "matching_columns": [
+          "amount",
+          "status",
+          "channel",
+          "merchant"
+        ],
+        "matching_field_count": 4,
+        "similarity": 1.0,
+        "action": "REVIEW_ONLY"
+      },
+      {
+        "left_row_index": 6,
+        "right_row_index": 7,
+        "time_delta_seconds": 15.0,
+        "matching_columns": [
+          "amount",
+          "status",
+          "channel",
+          "merchant"
+        ],
+        "matching_field_count": 4,
+        "similarity": 1.0,
+        "action": "REVIEW_ONLY"
+      },
+      {
+        "left_row_index": 12,
+        "right_row_index": 13,
+        "time_delta_seconds": 15.0,
+        "matching_columns": [
+          "amount",
+          "status",
+          "channel",
+          "merchant"
+        ],
+        "matching_field_count": 4,
+        "similarity": 1.0,
+        "action": "REVIEW_ONLY"
+      },
+      {
+        "left_row_index": 24,
+        "right_row_index": 25,
+        "time_delta_seconds": 16.0,
+        "matching_columns": [
+          "amount",
+          "status",
+          "channel",
+          "merchant"
+        ],
+        "matching_field_count": 4,
+        "similarity": 1.0,
+        "action": "REVIEW_ONLY"
+      },
+      {
+        "left_row_index": 15,
+        "right_row_index": 16,
+        "time_delta_seconds": 18.0,
+        "matching_columns": [
+          "amount",
+          "status",
+          "channel",
+          "merchant"
+        ],
+        "matching_field_count": 4,
+        "similarity": 1.0,
+        "action": "REVIEW_ONLY"
+      },
+      {
+        "left_row_index": 21,
+        "right_row_index": 22,
+        "time_delta_seconds": 22.0,
+        "matching_columns": [
+          "amount",
+          "status",
+          "channel",
+          "merchant"
+        ],
+        "matching_field_count": 4,
+        "similarity": 1.0,
+        "action": "REVIEW_ONLY"
+      }
+    ]
+  }
+}

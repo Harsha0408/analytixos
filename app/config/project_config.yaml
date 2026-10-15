@@ -1,0 +1,14 @@
+project:
+  name: automated_snowflake_analytics_tool
+  domain: unknown
+  ingestion_mode: batch
+
+ai:
+  sentiment: true
+  classification: true
+  executive_insights: true
+  cortex_analyst: true
+
+workflow:
+  human_approval: true
+  max_retries: 3
